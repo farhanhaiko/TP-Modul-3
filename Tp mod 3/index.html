@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhan Haiko Rizqi</title>
+</head>
+<body>
+
+    <h1>Profil Pribadi</h1>
+    <table style="width:100%;"> <!--Tag Table berfungsi untuk membuat tabel-->
+        <tr> <!--tr (table row) berfungsi untuk membuat baris dalam tabel-->
+            <td style="vertical-align: top; width: 220px;"> <!--td (table data) membuat sel data pada tabel-->
+                <h3>Foto Profil</h3>
+                <img src="Foto Profil.jpg" alt="Foto Profil Saya" width="200"> <!--img (image) Untuk menampilkan gambar-->
+            </td>
+            <td style="vertical-align: top;">
+                <h3>Video Perkenalan</h3>
+                <video width="200" controls> <!--vidio berguna untuk menampilkan vidio di halaman web-->
+                    <source src="Vidio Perkenalan.mp4" type="video/mp4">
+                    
+                </video>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+    <div> <!--Tag div Digunakan sebagai wadah (container) untuk mengelompokkan elemen-->
+        <h2>Tentang Saya</h2>
+        <p>Halo Semuanya! Saya adalah seorang mahasiswa S1 Teknologi Informasi, Telkom University Bandung</p>
+    </div>
+    <hr>
+
+    <div>
+        <h2>Keterampilan</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th align="left">Keterampilan Tingkat</th> <!-- th (Table Header)membuat tabel sel header-->
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML & CSS</td>
+                    <td>Mahir</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Menengah</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Pemula</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <hr>
+    <div>
+        <h2>Hubungi Saya</h2>
+        <form> <!--Tag Form Digunakan untuk membuat form atau formulir input data-->
+            <table>
+                <tr>
+                    <td><label for="nama">Nama:</label></td>
+                    <td><input type="text" id="nama" name="nama"></td> <!--tag indput berfungsi sebagai Elemen input untuk formulir-->
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email"></td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: top;"><label for="pesan">Pesan:</label></td>
+                    <td><textarea id="pesan" name="pesan" rows="4"></textarea></td> <!--textarea berguna untuk Membuat area teks yang lebih besar atau lebih banyak (multi-line) -->
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><button type="submit">Kirim Pesan</button></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <hr>
+    <div>
+        <h2>Media Sosial</h2>
+        <a href="#">LinkedIn</a> <!--a (anchor) membuat hyperlink (tautan)-->
+        <a href="#">GitHub</a> 
+        <a href="#">Instagram</a>
+    </div>
+
+</body>
+</html>|
